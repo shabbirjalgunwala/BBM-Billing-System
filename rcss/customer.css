@@ -1,0 +1,105 @@
+/* =========================================
+   RESPONSIVE MEDIA QUERIES FOR CUSTOMERS
+   ========================================= */
+
+/* --- Tablet View (max-width: 992px) --- */
+@media screen and (max-width: 1024px) {
+    .rcontent {
+        padding: 20px !important;
+    }
+    
+    .invoice-box {
+        padding: 20px !important;
+    }
+}
+
+/* --- Mobile View (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+    
+    /* 1. Layout & Spacing */
+    .rcontent {
+        padding: 10px !important;
+    }
+    
+    .invoice-box {
+        padding: 15px !important;
+        border: none !important;     /* Clean look for mobile */
+        box-shadow: none !important;
+        margin-bottom: 20px !important;
+    }
+
+    .heading, .table-header-flex h2 {
+        margin-bottom: 15px !important;
+        font-size: 20px !important;
+        text-align: center;
+    }
+
+    /* 2. Stack the Form Inputs (Name, GST, State, etc.) */
+    .invoice-header-grid {
+        grid-template-columns: 1fr !important; /* Force single column */
+        gap: 15px !important;
+    }
+
+    /* 3. Handle the Data Table (Horizontal Scroll) */
+    .table-header-flex {
+        flex-direction: column !important; /* Stack heading and toggle button */
+        gap: 15px !important;
+        align-items: stretch !important;
+        padding-bottom: 15px !important;
+    }
+
+    .btn-toggle {
+        width: 100% !important; /* Full width for easy tapping */
+        padding: 12px !important;
+    }
+
+    .search-bar {
+        margin-bottom: 15px !important;
+    }
+
+    /* Target the div wrapping the table to allow scrolling */
+    .table-section div[style*="overflow-x: auto;"] {
+        -webkit-overflow-scrolling: touch; /* Smooth scroll on iOS */
+    }
+    
+    .cust-table {
+        min-width: 600px !important; /* Force table width so columns stay readable */
+    }
+
+    /* 4. Adjust Table Action Buttons (Edit/Delete) */
+    /* 4. Adjust Table Action Buttons (Edit/Delete) */
+    .action-btns {
+        flex-direction: row !important; /* Align horizontally instead of stacking */
+        justify-content: flex-start !important;
+        gap: 8px !important;
+    }
+
+    .btn-edit, .btn-delete {
+        width: auto !important; /* Let them size to their text */
+        flex: 1; /* Makes them equal width side-by-side */
+        text-align: center;
+        box-sizing: border-box;
+        padding: 8px 10px !important; /* Slightly adjusted padding for mobile screens */
+    }
+
+    /* 5. Stack Footer Buttons (Save / Cancel) */
+    .invoice-footer {
+        padding-top: 15px !important;
+    }
+
+    .footer-buttons {
+        width: 100% !important;
+        flex-direction: column !important; /* Stack buttons vertically */
+        gap: 10px !important;
+    }
+
+    .btn-pay, 
+    .btn-cancel {
+        width: 100% !important;
+        padding: 15px !important; /* Taller for touch targets */
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        box-sizing: border-box;
+    }
+}

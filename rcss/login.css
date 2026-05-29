@@ -1,0 +1,57 @@
+/* =========================================
+   FULLSCREEN MOBILE ZOOM FIX
+   (Add to bottom of CSS)
+   ========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    /* 1. Make the Main Wrapper fill the screen */
+    .main-wrapper {
+        background-color: white; /* Seamless background */
+        align-items: flex-start; /* Start from top */
+        padding: 0;
+    }
+
+    /* 2. Make the Card 'Fullscreen' (Covers Mobile Screen) */
+    .login-card {
+        width: 100%;
+        height: 100vh; /* 100% of Viewport Height */
+        border: none;  /* Remove border for fullscreen look */
+        border-radius: 0; /* Remove corners */
+        box-shadow: none;
+        flex-direction: column; /* Stack vertically */
+    }
+
+    /* 3. Adjust Top Panel (Branding) */
+    .left-panel {
+        width: 100%;
+        padding: 40px 20px 10px 20px;
+        flex: 0 0 auto; /* Do not stretch height */
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    /* 4. Adjust Bottom Panel (Form) */
+    .right-panel {
+        width: 100%;
+        flex: 1; /* Take up all remaining height */
+        border-radius: 30px 30px 0 0; /* Round top corners only */
+        padding: 0px 30px 0px 30px;
+        background-color: #f0f4f8;
+        justify-content: flex-start;
+    }
+
+    /* 5. PREVENT STRETCHING (The "Zoom" Look) */
+    /* This centers the inputs and prevents them from being too wide */
+    .form-container {
+        max-width: 350px; /* Keep desktop-like width */
+        margin: 0 auto;   /* Center horizontally */
+    }
+
+    /* Hide the large image on mobile to save space */
+    .hero-image { display: none; }
+    
+    /* Center the Login Badge */
+    .badge-container { text-align: center; margin-bottom: 15px;}
+    .login-badge{ background-color:#f0f4f8; color: #004d40; box-shadow: none; font-size: x-large;}
+}

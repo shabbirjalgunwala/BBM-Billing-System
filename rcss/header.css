@@ -1,0 +1,75 @@
+/* =========================================
+   RESPONSIVE CSS (Mobile & Tablet)
+   ========================================= */
+
+/* --- Tablet View (Screens smaller than 992px) --- */
+@media screen and (max-width: 992px) {
+    .main-wrapper {
+        width: 98% !important; /* Use more screen width */
+        min-height: 90vh;
+    }
+    
+    /* Shrink sidebar slightly on tablets */
+    .sidebar {
+        width: 220px !important; 
+    }
+    
+    .header-title h1 {
+        font-size: 17px !important;
+    }
+}
+
+/* --- Mobile View (Screens smaller than 768px) --- */
+@media screen and (max-width: 768px) {
+    
+    body {
+        background-color: #fff !important; /* Remove mint bg on mobile */
+        align-items: flex-start !important; /* Align top */
+    }
+
+    /* 1. Make Main Wrapper Fullscreen */
+    .main-wrapper {
+        width: 100% !important;
+        max-width: 100% !important;
+        border-radius: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+        min-height: 100vh !important;
+    }
+
+    /* 2. Header: Stack Title and Buttons */
+    .app-header {
+        flex-direction: column !important;
+        text-align: center;
+        gap: 15px;
+        padding: 20px 15px !important;
+    }
+
+    .header-controls {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* 3. Layout: Stack Sidebar on top of Content */
+    .app-body {
+        flex-direction: column !important;
+    }
+
+    /* 4. Sidebar: Full width menu */
+    .sidebar {
+        width: 100% !important;
+        height: auto !important; /* Auto height based on links */
+        border-right: none !important;
+        border-bottom: 2px solid #e0e0e0 !important;
+    }
+
+    .sidebar li a {
+        text-align: center; /* Center links for easier clicking */
+        padding: 12px !important;
+    }
+
+    /* 5. Content Area */
+    .content-area {
+        padding: 20px 15px !important; /* Less padding on mobile */
+    }
+}

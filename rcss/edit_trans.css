@@ -1,0 +1,107 @@
+/* =========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================= */
+
+/* --- Tablet View (max-width: 992px) --- */
+@media screen and (max-width: 992px) {
+    .rcontent {
+        padding: 20px !important;
+    }
+    
+    .invoice-box {
+        padding: 30px !important;
+        max-width: 95% !important;
+    }
+}
+
+/* --- Mobile View (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+    
+    /* 1. Layout & Spacing */
+    .container {
+        padding: 0 !important;
+    }
+
+    .rcontent {
+        padding: 10px !important;
+        width: 100% !important;
+    }
+    
+    .invoice-box {
+        padding: 15px !important;
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+
+    .heading {
+        font-size: 20px !important;
+        text-align: center;
+        margin-bottom: 20px !important;
+    }
+
+    /* 2. Stack the Top Inputs (Date, Name, etc.) */
+    .invoice-header-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+
+    /* 3. Handle the Data Table (Horizontal Scroll) */
+    .product-table-container {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch; /* Smooth scroll on iOS */
+        width: 100% !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .product-table {
+        min-width: 600px !important; /* Force table width so inputs stay readable */
+    }
+    .productbox{
+        width:20%;
+    }
+    .ratebox{
+        width:10%;
+    }
+    .quantitybox{
+        width: 5%;
+    }
+    .btn-add-row ,
+    .btn-add-special{
+        width: 95% !important; /* Full width add button */
+        margin: 10px 5px !important;
+        text-align: center;
+    }
+
+    /* 4. Adjust Footer Totals */
+    .invoice-footer {
+        display: block !important; /* Remove flex to allow full width */
+        padding-top: 10px !important;
+    }
+
+    .totals-box {
+        width: 100% !important; /* Full width totals */
+        margin-left: 0 !important;
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 5. Adjust Action Buttons (Update, Cancel, Delete) */
+    .action-row {
+        flex-direction: column !important; /* Stack buttons vertically */
+        gap: 12px !important;
+        margin-top: 20px !important;
+    }
+
+    /* Make all buttons full width and taller for touch */
+    .btn-update, 
+    .btn-cancel, 
+    .btn-del-main {
+        width: 100% !important;
+        padding: 15px !important;
+        text-align: center !important;
+        flex: auto !important; /* Reset flex-grow behavior */
+        box-sizing: border-box !important;
+    }
+}

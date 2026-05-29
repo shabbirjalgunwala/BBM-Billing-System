@@ -1,0 +1,97 @@
+/* =========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================= */
+
+/* --- Tablet View (max-width: 992px) --- */
+@media screen and (max-width: 992px) {
+    .rcontent {
+        padding: 20px !important;
+    }
+    
+    .invoice-box {
+        padding: 20px !important;
+    }
+}
+
+/* --- Mobile View (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+    
+    /* 1. Layout & Spacing */
+    .rcontent {
+        padding: 10px !important;
+    }
+    
+    .invoice-box {
+        padding: 15px !important;
+        border: none !important;     /* Clean look for mobile */
+        box-shadow: none !important;
+    }
+
+    .heading {
+        margin-bottom: 20px !important;
+        font-size: 20px !important;
+        text-align: center;
+    }
+
+    /* 2. Stack the Top Inputs (Date, Name, etc.) */
+    .invoice-header-grid {
+        grid-template-columns: 1fr !important; /* Force single column */
+        gap: 15px !important;
+    }
+
+    /* 3. Handle the Data Table (Horizontal Scroll) */
+    /* This ensures columns don't get crushed */
+    .product-table-container {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch; /* Smooth scroll on iOS */
+    }
+    
+    .product-table {
+        min-width: 600px !important; /* Force table width so inputs stay readable */
+    }
+    .productbox{
+        width:20%;
+    }
+    .ratebox{
+        width:10%;
+    }
+    .quantitybox{
+        width: 5%;
+    }
+    .btn-add-row,
+    .btn-add-special {
+        width: 95% !important; /* Full width add button */
+        margin: 10px 5px !important;
+        text-align: center;
+    }
+
+    /* 4. Stack Footer (Totals & Buttons) */
+    .invoice-footer {
+        flex-direction: column-reverse !important; /* Put Totals on TOP, Buttons on BOTTOM */
+        gap: 20px !important;
+        padding-top: 10px !important;
+    }
+
+    /* 5. Adjust Totals Box */
+    .totals-box {
+        width: 100% !important;
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 6. Adjust Action Buttons */
+    .footer-buttons {
+        width: 100% !important;
+        flex-direction: column !important; /* Stack buttons vertically */
+        gap: 10px !important;
+    }
+
+    .btn-pay, 
+    .btn-cancel {
+        width: 100% !important;
+        padding: 15px !important; /* Taller for touch targets */
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+}

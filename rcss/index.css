@@ -1,0 +1,100 @@
+/* =========================================
+   GRID-STYLE RESPONSIVE LAYOUT
+   ========================================= */
+
+/* TABLET & MOBILE (Screens smaller than 1024px) */
+@media screen and (max-width: 1024px) {
+    
+    /* 1. Layout Container */
+    .content-area {
+        padding: 10px !important;
+    }
+    
+    /* Remove the 'Card' look on mobile to save space */
+    .transaction-card {
+        width: 100% !important;
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+
+    /* 2. Header & Title */
+    .card-header {
+        display: block !important; /* Stop side-by-side layout */
+        padding: 15px 10px !important;
+        background-color: #fff;
+    }
+
+    .page-title {
+        text-align: center;
+        margin-bottom: 20px !important;
+        font-size: 18px !important;
+        border-bottom: 2px solid #f4f4f4;
+        padding-bottom: 15px;
+        display: block;
+    }
+
+    /* 3. GRID FILTER SYSTEM (The "Proper" Style) */
+    .filter-group {
+        display: grid !important;
+        /* Create 2 equal columns for inputs */
+        grid-template-columns: 1fr 1fr; 
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+    /* Target specific inputs if needed, or just general styling */
+    .input-styled {
+        width: 100% !important;
+        min-width: 0 !important; /* Prevents overflow */
+        height: 45px !important; /* Taller for touch */
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+    .datecolumns{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    input[type="date"]{
+        background-color: white;
+    }
+    .showlabel{
+        display: flex;
+        font-size: 14px;
+        margin-left: 7px;
+        color: gray;
+    }
+    /* Make the Filter Button span the full width at bottom */
+    .btn-search {
+        grid-column: 1 / -1; /* Span across all columns */
+        width: 100% !important;
+        height: 45px !important;
+        margin-top: 5px !important;
+        font-size: 14px !important;
+    }
+
+    /* 4. Table Scroll Fix */
+    .table-responsive {
+        margin-top: 15px !important;
+        border: 1px solid #eee !important; /* Visual border for scroll area */
+        border-radius: 8px !important;
+        background: #fff;
+    }
+}
+
+/* SMALL MOBILE (Screens smaller than 600px) */
+@media screen and (max-width: 1024px) {
+    
+    /* On small phones, switch Grid to 1 column (Vertical Stack) */
+    .filter-group {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Reduce font size slightly for table */
+    .custom-table th, 
+    .custom-table td {
+        padding: 12px 10px !important;
+        font-size: 12px !important;
+    }
+}
